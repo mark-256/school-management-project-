@@ -1,0 +1,5 @@
+- [x] Install backend dependencies with pipenv
+- [x] Start the backend server with uvicorn (running on port 8001)
+- [x] Install frontend dependencies with npm
+- [x] Start the frontend development server
+- [ ] Open the browser to localhost:3000
